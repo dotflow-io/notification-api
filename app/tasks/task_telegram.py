@@ -1,10 +1,9 @@
 import os
-
 from json import dumps
 
+from dotenv import load_dotenv
 from dotflow import action
 from requests import post
-from dotenv import load_dotenv
 
 
 @action
