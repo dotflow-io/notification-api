@@ -1,4 +1,5 @@
 [tool.poetry]
+package-mode = false
 name = "Telegram-api"
 version = "0.1.0"
 description = ""
@@ -19,3 +20,11 @@ requests = "^2.32.3"
 [build-system]
 requires = ["poetry-core"]
 build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "ruff (>=0.17.7,<0.18.0)",
+    "mypy (>=2.4.1,<3.0.0)",
+    "pytest (>=9.2.0,<10.0.0)",
+    "types-requests (>=2.33.0.20261030,<3.0.0.0)"
+]
